@@ -1,0 +1,13 @@
+BDEPEND=>=dev-vcs/git-1.8.2.1[curl]
+DEFINED_PHASES=compile install postinst postrm unpack
+DESCRIPTION=Themes for GTK, grub, and plymouth included with Kali Linux
+EAPI=8
+HOMEPAGE=https://gitlab.com/kalilinux/packages/kali-themes
+INHERIT=xdg-utils git-r3
+IUSE=+themes icons grub plymouth
+LICENSE=GPL-3
+PROPERTIES=live
+RESTRICT=binchecks strip
+SLOT=0
+_eclasses_=xdg-utils	42869b3c8d86a70ef3cf75165a395e09	git-r3	875eb471682d3e1f18da124be97dcc81
+_md5_=1764d875cc903f36083c6d023a593770

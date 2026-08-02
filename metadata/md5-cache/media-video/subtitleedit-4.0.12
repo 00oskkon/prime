@@ -1,0 +1,12 @@
+DEFINED_PHASES=install prepare
+DEPEND=dev-lang/mono mpv? ( media-video/mpv ) vlc? ( media-video/vlc ) tesseract? ( app-text/tesseract ) ffmpeg? ( media-video/ffmpeg )
+DESCRIPTION=An advanced subtitle editor and converter
+EAPI=8
+HOMEPAGE=https://www.nikse.dk/SubtitleEdit
+IUSE=mpv vlc tesseract ffmpeg
+KEYWORDS=~amd64
+LICENSE=GPL-3
+RDEPEND=dev-lang/mono mpv? ( media-video/mpv ) vlc? ( media-video/vlc ) tesseract? ( app-text/tesseract ) ffmpeg? ( media-video/ffmpeg )
+SLOT=0
+SRC_URI=https://github.com/SubtitleEdit/subtitleedit/releases/download/4.0.12/SE4012.zip -> subtitleedit-4.0.12.zip
+_md5_=a629b10dd0e2909cb1b9199430a99e70

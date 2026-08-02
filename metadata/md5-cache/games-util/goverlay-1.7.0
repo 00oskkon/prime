@@ -1,0 +1,13 @@
+BDEPEND=>=dev-lang/lazarus-3.2:=
+DEFINED_PHASES=compile
+DEPEND=games-util/mangohud x11-apps/mesa-progs dev-util/vulkan-tools media-gfx/vkBasalt dev-libs/libqt6pas app-arch/p7zip net-misc/wget
+DESCRIPTION=A GUI to help manage Vulkan/OpenGL overlays
+EAPI=8
+HOMEPAGE=https://github.com/benjamimgois/goverlay
+KEYWORDS=~amd64
+LICENSE=GPL-3
+RDEPEND=games-util/mangohud x11-apps/mesa-progs dev-util/vulkan-tools media-gfx/vkBasalt dev-libs/libqt6pas app-arch/p7zip net-misc/wget
+RESTRICT=strip
+SLOT=0
+SRC_URI=https://github.com/benjamimgois/goverlay/archive/refs/tags/1.7.0.tar.gz -> goverlay-1.7.0.tar.gz
+_md5_=c3eb676945fd1dfd0f44d5fa68ec9a5a
