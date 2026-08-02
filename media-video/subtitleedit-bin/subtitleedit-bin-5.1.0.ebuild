@@ -13,7 +13,7 @@ LICENSE="MIT"
 SLOT="0"
 KEYWORDS="~amd64"
 
-IUSE="+mpv -vlc -tesseract"
+IUSE="+mpv -tesseract"
 
 S=${WORKDIR}
 
@@ -22,7 +22,6 @@ RESTRICT="strip"
 RDEPEND="
         media-video/ffmpeg
         mpv? ( media-video/mpv )
-        vlc? ( media-video/vlc )
         tesseract? ( app-text/tesseract )
 "
 
