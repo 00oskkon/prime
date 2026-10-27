@@ -34,7 +34,7 @@ src_install() {
 
         exeinto "${DESTDIR}"
 
-        doexe SubtitleEdit libHarfBuzzSharp.so libonigwrap.so libSkiaSharp.so
+        doexe SubtitleEdit libHarfBuzzSharp.so libSkiaSharp.so
 
         dosym -r "${DESTDIR}/SubtitleEdit" "/usr/bin/${MY_PN}"
 }
